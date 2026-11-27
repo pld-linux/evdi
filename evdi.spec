@@ -11,14 +11,14 @@
 Summary:	Extensible Virtual Display Interface library
 Summary(pl.UTF-8):	Biblioteka Extensible Virtual Display Interface
 Name:		evdi
-Version:	1.14.16
-%define	rel	2
+Version:	1.15.1
+%define	rel	1
 Release:	%{rel}
 License:	LGPL v2.1 (library), GPL v2 (kernel module), MIT (the rest)
 Group:		Libraries
 #Source0Download: https://github.com/DisplayLink/evdi/releases
 Source0:	https://github.com/DisplayLink/evdi/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	cbfc15e9ab71bdda5130149f40799835
+# Source0-md5:	f71b070639ef2708e4e94b926705287b
 URL:		https://github.com/DisplayLink/evdi
 %if %{with userspace}
 BuildRequires:	libdrm-devel
@@ -32,7 +32,7 @@ BuildRequires:	rpm-pythonprov
 %endif
 %if %{with kernel}
 %{expand:%buildrequires_kernel kernel%%{_alt_kernel}-module-build >= 3:4.15}
-%{expand:%buildrequires_kernel kernel%%{_alt_kernel}-module-build < 3:7}
+%{expand:%buildrequires_kernel kernel%%{_alt_kernel}-module-build < 3:8}
 BuildRequires:	rpmbuild(macros) >= 1.701
 %endif
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
