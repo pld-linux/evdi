@@ -61,7 +61,7 @@ Summary:	Header files for evdi library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki evdi
 License:	LGPL v2.1
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
+Requires:	%{name}%{?_isa} = %{version}-%{release}
 
 %description devel
 Header files for evdi library.
@@ -74,7 +74,7 @@ Summary:	Python interface to evdi library
 Summary(pl.UTF-8):	Interfejs Pythona do biblioteki evdi
 License:	MIT
 Group:		Libraries/Python
-Requires:	python3-libs >= 1:3.8
+Requires:	python3-libs%{?_isa} >= 1:3.8
 
 %description -n python3-pyevdi
 Python interface to evdi library.
